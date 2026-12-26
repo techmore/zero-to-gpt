@@ -2,6 +2,7 @@ name: selfcheck
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 permissions:
